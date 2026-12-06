@@ -1,0 +1,801 @@
+review_id,product,review_text,rating,sentiment
+555,laptop stand,Best laptop stand I have bought in years. Delivery was fast. Highly recommend.,4,positive
+435,running shoes,Best running shoes I have bought in years. Battery life is amazing. Great value for money.,4,positive
+482,bluetooth speaker,Not happy with this bluetooth speaker at all. Setup was confusing. Avoid.,2,negative
+293,power bank,"This power bank exceeded my expectations. The build quality is excellent, although the colour is slightly different. No complaints at all.",5,positive
+445,mechanical keyboard,Five stars for this mechanical keyboard. It was easy to set up. No complaints at all.,4,positive
+85,laptop stand,"Best laptop stand I have bought in years. It looks premium, although the colour is slightly different. Would buy again.",4,positive
+671,coffee maker,Best coffee maker I have bought in years. Customer service was quick and helpful. Would buy again.,4,positive
+76,phone case,Do not waste your money on this phone case. It broke on the second day. Returning it.,2,negative
+335,yoga mat,"This yoga mat exceeded my expectations. It feels sturdy and well made, although the colour is slightly different. Would buy again.",5,positive
+467,coffee maker,The coffee maker arrived early and works perfectly. Battery life is amazing. My family loves it too.,4,positive
+785,power bank,Best power bank I have bought in years. The sound is crisp and clear. My family loves it too.,4,positive
+62,coffee maker,Worst coffee maker I have ever owned. It overheats quickly. Not buying this brand again.,2,negative
+702,desk lamp,Really disappointed with this desk lamp. The material feels cheap. Avoid.,2,negative
+634,office chair,The office chair arrived damaged. Battery drains in a few hours. Avoid.,1,negative
+64,yoga mat,Not happy with this yoga mat at all. It does not match the description. Very poor value.,1,negative
+213,laptop stand,"Best laptop stand I have bought in years. It does exactly what it promises, although the colour is slightly different. My family loves it too.",4,positive
+573,wireless earbuds,Five stars for this wireless earbuds. The sound is crisp and clear. Would buy again.,4,positive
+506,running shoes,Worst running shoes I have ever owned. Battery drains in a few hours. Would not recommend.,2,negative
+495,office chair,"Absolutely love this office chair. Delivery was fast, though the price is a bit high. Highly recommend.",4,positive
+579,laptop stand,Five stars for this laptop stand. The build quality is excellent. My family loves it too.,5,positive
+309,yoga mat,"Absolutely love this yoga mat. The sound is crisp and clear, even though the manual is short. Great value for money.",5,positive
+778,phone case,Really disappointed with this phone case. It is uncomfortable after ten minutes. Would not recommend.,2,negative
+790,wireless earbuds,The wireless earbuds is poor quality. Customer service never replied. Would not recommend.,1,negative
+228,desk lamp,Worst desk lamp I have ever owned. Battery drains in a few hours. Returning it.,1,negative
+619,water bottle,"Great water bottle, worth every penny. The sound is crisp and clear. My family loves it too.",4,positive
+776,water bottle,Do not waste your money on this water bottle. Customer service never replied. Would not recommend.,2,negative
+396,power bank,Do not waste your money on this power bank. The material feels cheap. Would not recommend.,2,negative
+255,yoga mat,"Really happy with this yoga mat. The sound is crisp and clear, although the colour is slightly different. Highly recommend.",4,positive
+115,laptop stand,Really happy with this laptop stand. It does exactly what it promises. No complaints at all.,4,positive
+536,backpack,Worst backpack I have ever owned. The sound keeps cutting out. Not buying this brand again.,1,negative
+771,office chair,Five stars for this office chair. Battery life is amazing. Totally worth it.,4,positive
+29,power bank,"Fantastic power bank! It looks premium, although the colour is slightly different. No complaints at all.",4,positive
+91,desk lamp,Fantastic desk lamp! Delivery was fast. Totally worth it.,5,positive
+160,desk lamp,Worst desk lamp I have ever owned. The material feels cheap. Asked for a refund.,2,negative
+294,laptop stand,The laptop stand is poor quality. Customer service never replied. Would not recommend.,1,negative
+625,running shoes,"Great running shoes, worth every penny. It is very comfortable to use all day. Totally worth it.",5,positive
+777,coffee maker,This coffee maker exceeded my expectations. It was easy to set up. Totally worth it.,4,positive
+628,desk lamp,This desk lamp stopped working after a week. Delivery took three weeks. Asked for a refund.,2,negative
+316,backpack,The backpack arrived damaged. It broke on the second day. Not buying this brand again.,1,negative
+163,smart watch,Absolutely love this smart watch. It feels sturdy and well made. Would buy again.,4,positive
+50,laptop stand,This laptop stand stopped working after a week. Customer service never replied. Avoid.,1,negative
+479,bluetooth speaker,This bluetooth speaker exceeded my expectations. It was easy to set up. Great value for money.,5,positive
+767,backpack,"The backpack arrived early and works perfectly. It feels sturdy and well made, though the price is a bit high. Highly recommend.",4,positive
+680,backpack,Really disappointed with this backpack. Customer service never replied. Would not recommend.,2,negative
+505,water bottle,"This water bottle exceeded my expectations. It does exactly what it promises, although the colour is slightly different. My family loves it too.",5,positive
+378,water bottle,Terrible water bottle. It broke on the second day. Returning it.,2,negative
+475,desk lamp,"The desk lamp arrived early and works perfectly. It was easy to set up, even though the manual is short. My family loves it too.",5,positive
+695,running shoes,Really happy with this running shoes. It is very comfortable to use all day. My family loves it too.,5,positive
+770,coffee maker,Really disappointed with this coffee maker. It broke on the second day. Asked for a refund.,1,negative
+73,desk lamp,"Fantastic desk lamp! The build quality is excellent, even though the manual is short. Would buy again.",5,positive
+590,office chair,Worst office chair I have ever owned. It broke on the second day. Asked for a refund.,1,negative
+413,office chair,The office chair arrived early and works perfectly. Delivery was fast. Great value for money.,5,positive
+224,bluetooth speaker,The bluetooth speaker arrived damaged. Battery drains in a few hours. Not buying this brand again.,1,negative
+443,bluetooth speaker,Fantastic bluetooth speaker! It looks premium. Great value for money.,5,positive
+469,phone case,"Great phone case, worth every penny. It is very comfortable to use all day. Highly recommend.",4,positive
+637,office chair,"Great office chair, worth every penny. It is very comfortable to use all day, but the packaging could be better. No complaints at all.",4,positive
+730,yoga mat,Terrible yoga mat. Setup was confusing. Would not recommend.,2,negative
+198,water bottle,This water bottle stopped working after a week. Delivery took three weeks. Returning it.,1,negative
+583,desk lamp,"Absolutely love this desk lamp. The sound is crisp and clear, though the price is a bit high. Totally worth it.",5,positive
+478,running shoes,Worst running shoes I have ever owned. It does not match the description. Very poor value.,1,negative
+609,water bottle,Fantastic water bottle! Delivery was fast. Great value for money.,5,positive
+537,wireless earbuds,"This wireless earbuds exceeded my expectations. Delivery was fast, although the colour is slightly different. Great value for money.",5,positive
+211,yoga mat,Five stars for this yoga mat. Battery life is amazing. Totally worth it.,4,positive
+698,yoga mat,The yoga mat arrived damaged. It overheats quickly. Would not recommend.,2,negative
+24,desk lamp,The desk lamp is poor quality. The sound keeps cutting out. Returning it.,2,negative
+317,laptop stand,The laptop stand arrived early and works perfectly. The sound is crisp and clear. Totally worth it.,4,positive
+640,phone case,The phone case is poor quality. It broke on the second day. Would not recommend.,1,negative
+633,bluetooth speaker,The bluetooth speaker arrived early and works perfectly. It was easy to set up. Great value for money.,5,positive
+424,phone case,The phone case is poor quality. It broke on the second day. Returning it.,1,negative
+167,yoga mat,This yoga mat exceeded my expectations. It looks premium. Great value for money.,5,positive
+221,wireless earbuds,Five stars for this wireless earbuds. It is very comfortable to use all day. Highly recommend.,5,positive
+406,mechanical keyboard,Worst mechanical keyboard I have ever owned. Battery drains in a few hours. Very poor value.,2,negative
+156,office chair,The office chair arrived damaged. Delivery took three weeks. Would not recommend.,2,negative
+638,office chair,Worst office chair I have ever owned. The material feels cheap. Avoid.,1,negative
+155,office chair,The office chair arrived early and works perfectly. The sound is crisp and clear. Highly recommend.,4,positive
+251,backpack,The backpack arrived early and works perfectly. It does exactly what it promises. Totally worth it.,5,positive
+468,mechanical keyboard,This mechanical keyboard stopped working after a week. Battery drains in a few hours. Would not recommend.,1,negative
+697,wireless earbuds,This wireless earbuds exceeded my expectations. Delivery was fast. No complaints at all.,4,positive
+679,air fryer,Absolutely love this air fryer. The build quality is excellent. Would buy again.,4,positive
+564,backpack,Really disappointed with this backpack. It broke on the second day. Not buying this brand again.,1,negative
+471,laptop stand,"Great laptop stand, worth every penny. Battery life is amazing, though the price is a bit high. No complaints at all.",5,positive
+10,backpack,Do not waste your money on this backpack. Battery drains in a few hours. Returning it.,1,negative
+648,backpack,Really disappointed with this backpack. Setup was confusing. Not buying this brand again.,1,negative
+572,mechanical keyboard,Really disappointed with this mechanical keyboard. The material feels cheap. Returning it.,1,negative
+522,mechanical keyboard,Do not waste your money on this mechanical keyboard. It broke on the second day. Returning it.,2,negative
+273,smart watch,The smart watch arrived early and works perfectly. The sound is crisp and clear. Totally worth it.,4,positive
+249,air fryer,Fantastic air fryer! Battery life is amazing. Totally worth it.,4,positive
+623,smart watch,Fantastic smart watch! It was easy to set up. Totally worth it.,5,positive
+82,smart watch,The smart watch is poor quality. Customer service never replied. Avoid.,2,negative
+22,backpack,This backpack stopped working after a week. It is uncomfortable after ten minutes. Avoid.,2,negative
+350,running shoes,Terrible running shoes. Delivery took three weeks. Very poor value.,2,negative
+775,running shoes,Five stars for this running shoes. Customer service was quick and helpful. Totally worth it.,5,positive
+724,running shoes,Really disappointed with this running shoes. The material feels cheap. Not buying this brand again.,1,negative
+639,backpack,"The backpack arrived early and works perfectly. It was easy to set up, even though the manual is short. Would buy again.",4,positive
+607,wireless earbuds,This wireless earbuds exceeded my expectations. It looks premium. Great value for money.,4,positive
+49,air fryer,"Great air fryer, worth every penny. The build quality is excellent. Highly recommend.",4,positive
+624,water bottle,Worst water bottle I have ever owned. The sound keeps cutting out. Asked for a refund.,2,negative
+556,office chair,Not happy with this office chair at all. Setup was confusing. Avoid.,2,negative
+95,mechanical keyboard,"Really happy with this mechanical keyboard. Customer service was quick and helpful, even though the manual is short. No complaints at all.",4,positive
+107,yoga mat,"This yoga mat exceeded my expectations. Delivery was fast, but the packaging could be better. My family loves it too.",4,positive
+63,air fryer,"Absolutely love this air fryer. Battery life is amazing, although the colour is slightly different. No complaints at all.",4,positive
+510,office chair,This office chair stopped working after a week. Customer service never replied. Would not recommend.,1,negative
+620,wireless earbuds,Terrible wireless earbuds. It does not match the description. Not buying this brand again.,1,negative
+464,laptop stand,The laptop stand arrived damaged. Customer service never replied. Returning it.,2,negative
+310,mechanical keyboard,Worst mechanical keyboard I have ever owned. It is uncomfortable after ten minutes. Would not recommend.,1,negative
+37,running shoes,"Great running shoes, worth every penny. It does exactly what it promises. Would buy again.",5,positive
+323,running shoes,This running shoes exceeded my expectations. The build quality is excellent. Great value for money.,5,positive
+507,air fryer,Fantastic air fryer! It does exactly what it promises. Great value for money.,4,positive
+610,power bank,Not happy with this power bank at all. It is uncomfortable after ten minutes. Would not recommend.,1,negative
+329,laptop stand,"Best laptop stand I have bought in years. It was easy to set up, though the price is a bit high. Highly recommend.",5,positive
+382,desk lamp,Do not waste your money on this desk lamp. Customer service never replied. Returning it.,1,negative
+582,wireless earbuds,The wireless earbuds arrived damaged. The material feels cheap. Asked for a refund.,2,negative
+74,wireless earbuds,This wireless earbuds stopped working after a week. It does not match the description. Avoid.,2,negative
+426,water bottle,Not happy with this water bottle at all. It is uncomfortable after ten minutes. Avoid.,1,negative
+675,backpack,Five stars for this backpack. It was easy to set up. Great value for money.,5,positive
+352,running shoes,Do not waste your money on this running shoes. It does not match the description. Would not recommend.,1,negative
+269,water bottle,"Fantastic water bottle! It does exactly what it promises, even though the manual is short. Highly recommend.",5,positive
+318,wireless earbuds,Terrible wireless earbuds. It does not match the description. Not buying this brand again.,2,negative
+331,backpack,This backpack exceeded my expectations. Battery life is amazing. Totally worth it.,5,positive
+53,running shoes,"Really happy with this running shoes. It is very comfortable to use all day, even though the manual is short. Great value for money.",5,positive
+152,running shoes,Really disappointed with this running shoes. It broke on the second day. Very poor value.,1,negative
+215,air fryer,"Really happy with this air fryer. It was easy to set up, but the packaging could be better. Would buy again.",4,positive
+239,laptop stand,Best laptop stand I have bought in years. It is very comfortable to use all day. My family loves it too.,4,positive
+707,desk lamp,"Absolutely love this desk lamp. Customer service was quick and helpful, even though the manual is short. My family loves it too.",4,positive
+502,water bottle,The water bottle arrived damaged. Setup was confusing. Asked for a refund.,2,negative
+234,running shoes,This running shoes stopped working after a week. The sound keeps cutting out. Very poor value.,2,negative
+169,yoga mat,Five stars for this yoga mat. It was easy to set up. Great value for money.,5,positive
+454,phone case,Worst phone case I have ever owned. It does not match the description. Asked for a refund.,1,negative
+754,power bank,The power bank arrived damaged. Customer service never replied. Avoid.,1,negative
+539,power bank,Really happy with this power bank. It was easy to set up. My family loves it too.,4,positive
+86,wireless earbuds,Do not waste your money on this wireless earbuds. Delivery took three weeks. Very poor value.,1,negative
+168,power bank,The power bank is poor quality. The material feels cheap. Would not recommend.,2,negative
+25,phone case,"Great phone case, worth every penny. Delivery was fast, even though the manual is short. No complaints at all.",4,positive
+659,laptop stand,"The laptop stand arrived early and works perfectly. It was easy to set up, but the packaging could be better. Highly recommend.",4,positive
+66,running shoes,Do not waste your money on this running shoes. Battery drains in a few hours. Would not recommend.,2,negative
+745,bluetooth speaker,Five stars for this bluetooth speaker. It does exactly what it promises. Great value for money.,5,positive
+16,yoga mat,Really disappointed with this yoga mat. Customer service never replied. Returning it.,2,negative
+631,smart watch,Best smart watch I have bought in years. Customer service was quick and helpful. My family loves it too.,5,positive
+431,desk lamp,This desk lamp exceeded my expectations. Delivery was fast. Highly recommend.,4,positive
+792,running shoes,Do not waste your money on this running shoes. It is uncomfortable after ten minutes. Returning it.,1,negative
+13,office chair,Best office chair I have bought in years. It looks premium. Totally worth it.,4,positive
+627,yoga mat,Absolutely love this yoga mat. It was easy to set up. No complaints at all.,4,positive
+77,wireless earbuds,Best wireless earbuds I have bought in years. The sound is crisp and clear. Totally worth it.,5,positive
+654,water bottle,Do not waste your money on this water bottle. Setup was confusing. Returning it.,2,negative
+376,mechanical keyboard,Do not waste your money on this mechanical keyboard. Delivery took three weeks. Would not recommend.,2,negative
+137,phone case,Five stars for this phone case. Battery life is amazing. Totally worth it.,4,positive
+201,bluetooth speaker,Fantastic bluetooth speaker! It looks premium. Totally worth it.,5,positive
+512,backpack,The backpack arrived damaged. It is uncomfortable after ten minutes. Asked for a refund.,2,negative
+703,running shoes,"Great running shoes, worth every penny. It does exactly what it promises. Great value for money.",4,positive
+195,backpack,"Fantastic backpack! It was easy to set up, even though the manual is short. My family loves it too.",5,positive
+598,laptop stand,Worst laptop stand I have ever owned. Battery drains in a few hours. Asked for a refund.,1,negative
+417,yoga mat,Best yoga mat I have bought in years. Customer service was quick and helpful. Would buy again.,5,positive
+576,smart watch,This smart watch stopped working after a week. It does not match the description. Would not recommend.,1,negative
+274,desk lamp,The desk lamp arrived damaged. It overheats quickly. Would not recommend.,1,negative
+493,laptop stand,Really happy with this laptop stand. Customer service was quick and helpful. No complaints at all.,4,positive
+487,coffee maker,"Really happy with this coffee maker. Customer service was quick and helpful, although the colour is slightly different. Totally worth it.",5,positive
+389,power bank,Fantastic power bank! It looks premium. Totally worth it.,5,positive
+111,water bottle,Fantastic water bottle! It was easy to set up. Totally worth it.,4,positive
+588,laptop stand,Really disappointed with this laptop stand. It is uncomfortable after ten minutes. Not buying this brand again.,1,negative
+433,yoga mat,This yoga mat exceeded my expectations. Customer service was quick and helpful. No complaints at all.,4,positive
+70,running shoes,Do not waste your money on this running shoes. Delivery took three weeks. Would not recommend.,2,negative
+191,smart watch,Absolutely love this smart watch. It does exactly what it promises. Totally worth it.,4,positive
+59,smart watch,"Best smart watch I have bought in years. The sound is crisp and clear, even though the manual is short. No complaints at all.",5,positive
+450,air fryer,The air fryer is poor quality. It overheats quickly. Would not recommend.,1,negative
+34,backpack,Do not waste your money on this backpack. It does not match the description. Asked for a refund.,1,negative
+360,backpack,The backpack arrived damaged. It overheats quickly. Returning it.,1,negative
+232,yoga mat,Really disappointed with this yoga mat. It broke on the second day. Very poor value.,2,negative
+325,running shoes,"Really happy with this running shoes. Delivery was fast, although the colour is slightly different. Highly recommend.",5,positive
+501,air fryer,"Great air fryer, worth every penny. The sound is crisp and clear. Great value for money.",4,positive
+264,backpack,The backpack arrived damaged. Delivery took three weeks. Very poor value.,1,negative
+327,desk lamp,Fantastic desk lamp! Battery life is amazing. My family loves it too.,5,positive
+237,mechanical keyboard,Really happy with this mechanical keyboard. The sound is crisp and clear. Would buy again.,4,positive
+108,desk lamp,This desk lamp stopped working after a week. The material feels cheap. Returning it.,1,negative
+668,running shoes,Worst running shoes I have ever owned. Customer service never replied. Avoid.,2,negative
+214,water bottle,Really disappointed with this water bottle. It broke on the second day. Asked for a refund.,1,negative
+736,water bottle,Not happy with this water bottle at all. It does not match the description. Returning it.,1,negative
+453,yoga mat,Fantastic yoga mat! It looks premium. Highly recommend.,5,positive
+727,bluetooth speaker,Really happy with this bluetooth speaker. It looks premium. Highly recommend.,4,positive
+548,bluetooth speaker,Not happy with this bluetooth speaker at all. Customer service never replied. Not buying this brand again.,1,negative
+441,mechanical keyboard,"Great mechanical keyboard, worth every penny. The build quality is excellent, though the price is a bit high. My family loves it too.",4,positive
+399,bluetooth speaker,Really happy with this bluetooth speaker. It was easy to set up. No complaints at all.,5,positive
+485,backpack,"Great backpack, worth every penny. It feels sturdy and well made, though the price is a bit high. Totally worth it.",4,positive
+414,laptop stand,Terrible laptop stand. The sound keeps cutting out. Returning it.,1,negative
+68,wireless earbuds,Terrible wireless earbuds. The sound keeps cutting out. Avoid.,1,negative
+141,yoga mat,The yoga mat arrived early and works perfectly. It looks premium. Highly recommend.,4,positive
+277,smart watch,This smart watch exceeded my expectations. It feels sturdy and well made. Totally worth it.,4,positive
+67,backpack,"Great backpack, worth every penny. Customer service was quick and helpful. Would buy again.",5,positive
+713,backpack,"Great backpack, worth every penny. Battery life is amazing. Totally worth it.",4,positive
+649,laptop stand,Fantastic laptop stand! It feels sturdy and well made. No complaints at all.,4,positive
+683,backpack,This backpack exceeded my expectations. The build quality is excellent. Totally worth it.,5,positive
+26,air fryer,This air fryer stopped working after a week. It broke on the second day. Not buying this brand again.,1,negative
+149,bluetooth speaker,This bluetooth speaker exceeded my expectations. Delivery was fast. Totally worth it.,5,positive
+347,office chair,"Best office chair I have bought in years. Delivery was fast, though the price is a bit high. Would buy again.",4,positive
+54,power bank,This power bank stopped working after a week. The material feels cheap. Avoid.,1,negative
+705,bluetooth speaker,"The bluetooth speaker arrived early and works perfectly. The build quality is excellent, although the colour is slightly different. Totally worth it.",5,positive
+461,water bottle,"The water bottle arrived early and works perfectly. Battery life is amazing, although the colour is slightly different. No complaints at all.",5,positive
+319,wireless earbuds,"Great wireless earbuds, worth every penny. Battery life is amazing, even though the manual is short. My family loves it too.",5,positive
+541,desk lamp,"Great desk lamp, worth every penny. The build quality is excellent. My family loves it too.",4,positive
+422,air fryer,The air fryer is poor quality. Customer service never replied. Not buying this brand again.,2,negative
+418,running shoes,This running shoes stopped working after a week. The material feels cheap. Not buying this brand again.,2,negative
+549,power bank,The power bank arrived early and works perfectly. It does exactly what it promises. Would buy again.,4,positive
+367,smart watch,Best smart watch I have bought in years. The build quality is excellent. Would buy again.,5,positive
+252,smart watch,This smart watch stopped working after a week. It is uncomfortable after ten minutes. Returning it.,2,negative
+751,water bottle,Best water bottle I have bought in years. The build quality is excellent. Totally worth it.,5,positive
+344,coffee maker,Worst coffee maker I have ever owned. It is uncomfortable after ten minutes. Avoid.,2,negative
+721,backpack,Best backpack I have bought in years. It looks premium. Would buy again.,5,positive
+614,office chair,Terrible office chair. Setup was confusing. Asked for a refund.,2,negative
+735,phone case,Five stars for this phone case. It does exactly what it promises. Would buy again.,5,positive
+89,running shoes,"Great running shoes, worth every penny. It feels sturdy and well made. No complaints at all.",4,positive
+786,water bottle,Worst water bottle I have ever owned. It overheats quickly. Not buying this brand again.,1,negative
+9,power bank,The power bank arrived early and works perfectly. Battery life is amazing. Totally worth it.,5,positive
+726,water bottle,This water bottle stopped working after a week. Battery drains in a few hours. Would not recommend.,1,negative
+348,laptop stand,Really disappointed with this laptop stand. It broke on the second day. Avoid.,2,negative
+109,running shoes,"Absolutely love this running shoes. It does exactly what it promises, although the colour is slightly different. Great value for money.",4,positive
+305,water bottle,"Great water bottle, worth every penny. Battery life is amazing. Great value for money.",4,positive
+280,mechanical keyboard,Worst mechanical keyboard I have ever owned. The material feels cheap. Avoid.,2,negative
+14,backpack,Terrible backpack. It overheats quickly. Not buying this brand again.,1,negative
+385,water bottle,"Really happy with this water bottle. The sound is crisp and clear, but the packaging could be better. Highly recommend.",4,positive
+231,desk lamp,This desk lamp exceeded my expectations. It is very comfortable to use all day. Totally worth it.,5,positive
+546,laptop stand,Not happy with this laptop stand at all. The sound keeps cutting out. Would not recommend.,1,negative
+57,backpack,"Absolutely love this backpack. It feels sturdy and well made, but the packaging could be better. Would buy again.",5,positive
+102,office chair,The office chair arrived damaged. Setup was confusing. Avoid.,1,negative
+722,mechanical keyboard,The mechanical keyboard arrived damaged. It broke on the second day. Asked for a refund.,1,negative
+660,water bottle,The water bottle is poor quality. It overheats quickly. Would not recommend.,2,negative
+243,phone case,Really happy with this phone case. Customer service was quick and helpful. Highly recommend.,5,positive
+333,coffee maker,Fantastic coffee maker! Battery life is amazing. Totally worth it.,5,positive
+126,desk lamp,Worst desk lamp I have ever owned. Delivery took three weeks. Returning it.,1,negative
+768,wireless earbuds,The wireless earbuds arrived damaged. Setup was confusing. Returning it.,1,negative
+436,mechanical keyboard,Do not waste your money on this mechanical keyboard. It is uncomfortable after ten minutes. Asked for a refund.,2,negative
+278,desk lamp,Not happy with this desk lamp at all. It does not match the description. Asked for a refund.,2,negative
+322,air fryer,Not happy with this air fryer at all. It is uncomfortable after ten minutes. Would not recommend.,2,negative
+791,laptop stand,"Great laptop stand, worth every penny. It feels sturdy and well made. Totally worth it.",4,positive
+230,air fryer,Really disappointed with this air fryer. It does not match the description. Very poor value.,2,negative
+246,smart watch,Do not waste your money on this smart watch. Setup was confusing. Would not recommend.,2,negative
+345,running shoes,"Fantastic running shoes! It does exactly what it promises, even though the manual is short. Totally worth it.",5,positive
+159,phone case,Absolutely love this phone case. Customer service was quick and helpful. No complaints at all.,5,positive
+518,wireless earbuds,The wireless earbuds is poor quality. Customer service never replied. Very poor value.,2,negative
+356,phone case,Really disappointed with this phone case. It does not match the description. Very poor value.,1,negative
+794,bluetooth speaker,Not happy with this bluetooth speaker at all. The material feels cheap. Returning it.,1,negative
+645,bluetooth speaker,"Five stars for this bluetooth speaker. It looks premium, though the price is a bit high. Would buy again.",5,positive
+139,running shoes,This running shoes exceeded my expectations. It feels sturdy and well made. No complaints at all.,4,positive
+504,phone case,Really disappointed with this phone case. Customer service never replied. Asked for a refund.,2,negative
+508,office chair,Not happy with this office chair at all. Delivery took three weeks. Very poor value.,1,negative
+513,desk lamp,"Great desk lamp, worth every penny. It feels sturdy and well made, even though the manual is short. Would buy again.",4,positive
+759,mechanical keyboard,"Great mechanical keyboard, worth every penny. Battery life is amazing. No complaints at all.",5,positive
+774,air fryer,Really disappointed with this air fryer. The material feels cheap. Not buying this brand again.,2,negative
+586,power bank,Do not waste your money on this power bank. It overheats quickly. Avoid.,2,negative
+545,mechanical keyboard,"Great mechanical keyboard, worth every penny. Delivery was fast, though the price is a bit high. Highly recommend.",4,positive
+297,desk lamp,"Best desk lamp I have bought in years. It was easy to set up, but the packaging could be better. No complaints at all.",5,positive
+21,laptop stand,"Absolutely love this laptop stand. Battery life is amazing, although the colour is slightly different. Totally worth it.",5,positive
+304,yoga mat,Worst yoga mat I have ever owned. Delivery took three weeks. Not buying this brand again.,1,negative
+31,coffee maker,"Five stars for this coffee maker. It feels sturdy and well made, though the price is a bit high. Would buy again.",4,positive
+28,backpack,Not happy with this backpack at all. Delivery took three weeks. Returning it.,1,negative
+719,backpack,"Great backpack, worth every penny. It is very comfortable to use all day. Highly recommend.",4,positive
+519,coffee maker,Five stars for this coffee maker. It does exactly what it promises. Great value for money.,4,positive
+183,air fryer,The air fryer arrived early and works perfectly. It does exactly what it promises. Would buy again.,4,positive
+693,smart watch,"This smart watch exceeded my expectations. Delivery was fast, even though the manual is short. Totally worth it.",4,positive
+363,coffee maker,The coffee maker arrived early and works perfectly. It does exactly what it promises. My family loves it too.,5,positive
+690,mechanical keyboard,Really disappointed with this mechanical keyboard. It does not match the description. Not buying this brand again.,1,negative
+458,running shoes,Do not waste your money on this running shoes. It does not match the description. Avoid.,2,negative
+670,smart watch,The smart watch arrived damaged. Setup was confusing. Very poor value.,1,negative
+124,air fryer,Really disappointed with this air fryer. It overheats quickly. Asked for a refund.,1,negative
+787,laptop stand,"Fantastic laptop stand! Delivery was fast, although the colour is slightly different. Highly recommend.",5,positive
+420,bluetooth speaker,Really disappointed with this bluetooth speaker. Customer service never replied. Not buying this brand again.,1,negative
+256,air fryer,Do not waste your money on this air fryer. The sound keeps cutting out. Would not recommend.,1,negative
+98,phone case,Really disappointed with this phone case. Customer service never replied. Avoid.,2,negative
+94,desk lamp,Do not waste your money on this desk lamp. It broke on the second day. Avoid.,1,negative
+560,phone case,The phone case arrived damaged. Battery drains in a few hours. Not buying this brand again.,1,negative
+528,coffee maker,The coffee maker arrived damaged. The material feels cheap. Would not recommend.,1,negative
+521,air fryer,Absolutely love this air fryer. Delivery was fast. Great value for money.,4,positive
+793,air fryer,The air fryer arrived early and works perfectly. Battery life is amazing. Would buy again.,4,positive
+244,phone case,This phone case stopped working after a week. It broke on the second day. Not buying this brand again.,2,negative
+490,air fryer,Really disappointed with this air fryer. The sound keeps cutting out. Not buying this brand again.,1,negative
+39,desk lamp,The desk lamp arrived early and works perfectly. The sound is crisp and clear. Great value for money.,4,positive
+176,bluetooth speaker,The bluetooth speaker is poor quality. The sound keeps cutting out. Very poor value.,2,negative
+342,bluetooth speaker,The bluetooth speaker is poor quality. It broke on the second day. Avoid.,1,negative
+616,backpack,Do not waste your money on this backpack. Delivery took three weeks. Very poor value.,2,negative
+800,water bottle,The water bottle is poor quality. It does not match the description. Returning it.,2,negative
+128,bluetooth speaker,Not happy with this bluetooth speaker at all. It is uncomfortable after ten minutes. Not buying this brand again.,2,negative
+384,phone case,Worst phone case I have ever owned. Delivery took three weeks. Not buying this brand again.,1,negative
+704,coffee maker,The coffee maker arrived damaged. It is uncomfortable after ten minutes. Avoid.,2,negative
+444,bluetooth speaker,Terrible bluetooth speaker. The sound keeps cutting out. Asked for a refund.,1,negative
+355,power bank,Really happy with this power bank. The sound is crisp and clear. My family loves it too.,4,positive
+341,desk lamp,Really happy with this desk lamp. Customer service was quick and helpful. Great value for money.,4,positive
+434,bluetooth speaker,Do not waste your money on this bluetooth speaker. The sound keeps cutting out. Would not recommend.,1,negative
+455,smart watch,"This smart watch exceeded my expectations. The build quality is excellent, though the price is a bit high. Great value for money.",5,positive
+456,wireless earbuds,Really disappointed with this wireless earbuds. Setup was confusing. Returning it.,2,negative
+113,power bank,Really happy with this power bank. It does exactly what it promises. Great value for money.,5,positive
+497,bluetooth speaker,Best bluetooth speaker I have bought in years. It feels sturdy and well made. Great value for money.,4,positive
+35,laptop stand,"Absolutely love this laptop stand. Customer service was quick and helpful, but the packaging could be better. My family loves it too.",4,positive
+133,wireless earbuds,"Great wireless earbuds, worth every penny. It looks premium, but the packaging could be better. No complaints at all.",5,positive
+621,water bottle,This water bottle exceeded my expectations. It feels sturdy and well made. Highly recommend.,5,positive
+643,smart watch,"Five stars for this smart watch. Customer service was quick and helpful, although the colour is slightly different. Would buy again.",5,positive
+15,coffee maker,"Five stars for this coffee maker. It is very comfortable to use all day, although the colour is slightly different. Totally worth it.",5,positive
+532,phone case,The phone case is poor quality. The sound keeps cutting out. Avoid.,2,negative
+235,laptop stand,"Really happy with this laptop stand. It does exactly what it promises, though the price is a bit high. No complaints at all.",4,positive
+432,wireless earbuds,The wireless earbuds is poor quality. It is uncomfortable after ten minutes. Not buying this brand again.,1,negative
+125,running shoes,The running shoes arrived early and works perfectly. Delivery was fast. Would buy again.,5,positive
+574,power bank,Really disappointed with this power bank. It overheats quickly. Not buying this brand again.,2,negative
+289,air fryer,Fantastic air fryer! Customer service was quick and helpful. Highly recommend.,5,positive
+194,power bank,Really disappointed with this power bank. It broke on the second day. Avoid.,1,negative
+701,water bottle,This water bottle exceeded my expectations. Delivery was fast. Would buy again.,5,positive
+129,office chair,Five stars for this office chair. It looks premium. Would buy again.,4,positive
+320,backpack,Really disappointed with this backpack. It does not match the description. Asked for a refund.,2,negative
+276,running shoes,Do not waste your money on this running shoes. Setup was confusing. Asked for a refund.,1,negative
+472,laptop stand,Really disappointed with this laptop stand. Battery drains in a few hours. Would not recommend.,1,negative
+263,wireless earbuds,Absolutely love this wireless earbuds. The sound is crisp and clear. Highly recommend.,4,positive
+60,smart watch,Really disappointed with this smart watch. Battery drains in a few hours. Not buying this brand again.,2,negative
+543,bluetooth speaker,This bluetooth speaker exceeded my expectations. It was easy to set up. No complaints at all.,5,positive
+685,bluetooth speaker,This bluetooth speaker exceeded my expectations. The sound is crisp and clear. Totally worth it.,5,positive
+712,running shoes,Do not waste your money on this running shoes. Setup was confusing. Asked for a refund.,1,negative
+665,yoga mat,"Really happy with this yoga mat. It looks premium, though the price is a bit high. Totally worth it.",4,positive
+330,air fryer,Not happy with this air fryer at all. Delivery took three weeks. Very poor value.,1,negative
+452,running shoes,Do not waste your money on this running shoes. It does not match the description. Very poor value.,2,negative
+260,yoga mat,Not happy with this yoga mat at all. Setup was confusing. Avoid.,1,negative
+209,bluetooth speaker,"Best bluetooth speaker I have bought in years. The sound is crisp and clear, even though the manual is short. No complaints at all.",5,positive
+716,mechanical keyboard,This mechanical keyboard stopped working after a week. It is uncomfortable after ten minutes. Avoid.,2,negative
+446,air fryer,Really disappointed with this air fryer. Battery drains in a few hours. Not buying this brand again.,1,negative
+392,mechanical keyboard,Terrible mechanical keyboard. The material feels cheap. Not buying this brand again.,2,negative
+673,smart watch,Fantastic smart watch! Delivery was fast. Totally worth it.,4,positive
+207,backpack,"Great backpack, worth every penny. It is very comfortable to use all day. Great value for money.",5,positive
+233,office chair,This office chair exceeded my expectations. It does exactly what it promises. Would buy again.,5,positive
+409,phone case,Really happy with this phone case. The build quality is excellent. No complaints at all.,4,positive
+311,bluetooth speaker,Five stars for this bluetooth speaker. The sound is crisp and clear. No complaints at all.,5,positive
+116,office chair,The office chair arrived damaged. The sound keeps cutting out. Returning it.,2,negative
+343,water bottle,The water bottle arrived early and works perfectly. It looks premium. Totally worth it.,4,positive
+178,office chair,Worst office chair I have ever owned. It overheats quickly. Returning it.,1,negative
+606,desk lamp,The desk lamp is poor quality. Delivery took three weeks. Avoid.,2,negative
+299,air fryer,Fantastic air fryer! Battery life is amazing. No complaints at all.,4,positive
+427,smart watch,The smart watch arrived early and works perfectly. It was easy to set up. Great value for money.,4,positive
+477,phone case,Really happy with this phone case. Delivery was fast. My family loves it too.,5,positive
+410,wireless earbuds,The wireless earbuds arrived damaged. The sound keeps cutting out. Not buying this brand again.,1,negative
+798,air fryer,Really disappointed with this air fryer. It does not match the description. Returning it.,1,negative
+36,air fryer,Do not waste your money on this air fryer. It broke on the second day. Not buying this brand again.,2,negative
+8,water bottle,Really disappointed with this water bottle. Delivery took three weeks. Very poor value.,1,negative
+361,wireless earbuds,"Great wireless earbuds, worth every penny. The sound is crisp and clear. No complaints at all.",5,positive
+725,power bank,This power bank exceeded my expectations. It does exactly what it promises. Would buy again.,4,positive
+301,office chair,Really happy with this office chair. The build quality is excellent. Highly recommend.,5,positive
+526,air fryer,The air fryer is poor quality. It does not match the description. Very poor value.,1,negative
+734,laptop stand,Terrible laptop stand. The material feels cheap. Asked for a refund.,1,negative
+181,power bank,Absolutely love this power bank. The build quality is excellent. Highly recommend.,5,positive
+205,wireless earbuds,"Really happy with this wireless earbuds. Delivery was fast, although the colour is slightly different. No complaints at all.",4,positive
+706,wireless earbuds,Not happy with this wireless earbuds at all. It overheats quickly. Asked for a refund.,1,negative
+741,coffee maker,Absolutely love this coffee maker. The build quality is excellent. Would buy again.,5,positive
+81,desk lamp,"Great desk lamp, worth every penny. It does exactly what it promises. Great value for money.",4,positive
+1,desk lamp,This desk lamp exceeded my expectations. The build quality is excellent. Would buy again.,4,positive
+708,laptop stand,The laptop stand arrived damaged. It overheats quickly. Very poor value.,2,negative
+123,running shoes,Fantastic running shoes! It looks premium. No complaints at all.,5,positive
+742,yoga mat,Worst yoga mat I have ever owned. Setup was confusing. Returning it.,2,negative
+19,running shoes,Really happy with this running shoes. It does exactly what it promises. No complaints at all.,5,positive
+346,phone case,Terrible phone case. The sound keeps cutting out. Very poor value.,1,negative
+87,bluetooth speaker,"The bluetooth speaker arrived early and works perfectly. It does exactly what it promises, though the price is a bit high. Great value for money.",5,positive
+603,yoga mat,"The yoga mat arrived early and works perfectly. Delivery was fast, though the price is a bit high. Would buy again.",5,positive
+119,backpack,Five stars for this backpack. Delivery was fast. Totally worth it.,5,positive
+554,smart watch,Really disappointed with this smart watch. Customer service never replied. Avoid.,2,negative
+262,office chair,This office chair stopped working after a week. It broke on the second day. Avoid.,2,negative
+652,laptop stand,The laptop stand arrived damaged. The material feels cheap. Very poor value.,1,negative
+18,phone case,Worst phone case I have ever owned. Setup was confusing. Would not recommend.,1,negative
+100,smart watch,The smart watch arrived damaged. It is uncomfortable after ten minutes. Very poor value.,1,negative
+372,desk lamp,Worst desk lamp I have ever owned. It overheats quickly. Avoid.,2,negative
+266,wireless earbuds,Worst wireless earbuds I have ever owned. Battery drains in a few hours. Would not recommend.,1,negative
+717,laptop stand,Really happy with this laptop stand. Delivery was fast. Would buy again.,4,positive
+104,laptop stand,The laptop stand arrived damaged. Setup was confusing. Avoid.,1,negative
+772,mechanical keyboard,The mechanical keyboard arrived damaged. Customer service never replied. Very poor value.,2,negative
+542,phone case,This phone case stopped working after a week. Battery drains in a few hours. Returning it.,1,negative
+254,backpack,The backpack arrived damaged. It overheats quickly. Returning it.,2,negative
+328,yoga mat,Terrible yoga mat. Setup was confusing. Would not recommend.,1,negative
+90,power bank,This power bank stopped working after a week. Delivery took three weeks. Asked for a refund.,2,negative
+30,laptop stand,Worst laptop stand I have ever owned. Battery drains in a few hours. Very poor value.,1,negative
+783,air fryer,Best air fryer I have bought in years. It was easy to set up. No complaints at all.,4,positive
+365,yoga mat,Absolutely love this yoga mat. The sound is crisp and clear. Highly recommend.,5,positive
+540,desk lamp,Not happy with this desk lamp at all. It broke on the second day. Returning it.,2,negative
+718,smart watch,The smart watch arrived damaged. Battery drains in a few hours. Not buying this brand again.,2,negative
+459,wireless earbuds,This wireless earbuds exceeded my expectations. It looks premium. No complaints at all.,4,positive
+400,mechanical keyboard,This mechanical keyboard stopped working after a week. It broke on the second day. Would not recommend.,1,negative
+769,running shoes,Really happy with this running shoes. It was easy to set up. Totally worth it.,5,positive
+197,air fryer,"Really happy with this air fryer. It was easy to set up, though the price is a bit high. My family loves it too.",5,positive
+577,air fryer,"Absolutely love this air fryer. It was easy to set up, but the packaging could be better. Great value for money.",4,positive
+550,power bank,This power bank stopped working after a week. Setup was confusing. Returning it.,2,negative
+312,water bottle,This water bottle stopped working after a week. It is uncomfortable after ten minutes. Returning it.,2,negative
+608,desk lamp,Do not waste your money on this desk lamp. It overheats quickly. Returning it.,2,negative
+428,yoga mat,Do not waste your money on this yoga mat. It broke on the second day. Not buying this brand again.,1,negative
+114,mechanical keyboard,Do not waste your money on this mechanical keyboard. Battery drains in a few hours. Very poor value.,1,negative
+135,backpack,Really happy with this backpack. Delivery was fast. My family loves it too.,4,positive
+33,bluetooth speaker,"Five stars for this bluetooth speaker. Battery life is amazing, but the packaging could be better. My family loves it too.",4,positive
+46,wireless earbuds,The wireless earbuds arrived damaged. It broke on the second day. Avoid.,2,negative
+223,backpack,"Great backpack, worth every penny. Battery life is amazing, even though the manual is short. Great value for money.",5,positive
+308,smart watch,Really disappointed with this smart watch. Customer service never replied. Would not recommend.,2,negative
+242,smart watch,Worst smart watch I have ever owned. It is uncomfortable after ten minutes. Avoid.,2,negative
+740,phone case,Do not waste your money on this phone case. Delivery took three weeks. Would not recommend.,2,negative
+47,phone case,"Five stars for this phone case. It was easy to set up, although the colour is slightly different. Highly recommend.",4,positive
+470,wireless earbuds,The wireless earbuds is poor quality. Delivery took three weeks. Would not recommend.,2,negative
+720,smart watch,This smart watch stopped working after a week. Battery drains in a few hours. Avoid.,1,negative
+200,laptop stand,The laptop stand arrived damaged. The material feels cheap. Would not recommend.,1,negative
+408,air fryer,Worst air fryer I have ever owned. It broke on the second day. Not buying this brand again.,1,negative
+27,coffee maker,Fantastic coffee maker! It was easy to set up. No complaints at all.,4,positive
+419,backpack,"Absolutely love this backpack. Customer service was quick and helpful, but the packaging could be better. No complaints at all.",4,positive
+535,phone case,"Best phone case I have bought in years. Delivery was fast, even though the manual is short. My family loves it too.",4,positive
+489,backpack,The backpack arrived early and works perfectly. It feels sturdy and well made. Totally worth it.,5,positive
+315,coffee maker,Five stars for this coffee maker. The sound is crisp and clear. Totally worth it.,5,positive
+282,running shoes,Do not waste your money on this running shoes. It broke on the second day. Avoid.,1,negative
+174,yoga mat,This yoga mat stopped working after a week. Delivery took three weeks. Returning it.,2,negative
+403,air fryer,Five stars for this air fryer. It feels sturdy and well made. Highly recommend.,4,positive
+206,phone case,Worst phone case I have ever owned. The sound keeps cutting out. Not buying this brand again.,2,negative
+261,bluetooth speaker,Five stars for this bluetooth speaker. It looks premium. No complaints at all.,4,positive
+110,backpack,Do not waste your money on this backpack. Delivery took three weeks. Not buying this brand again.,2,negative
+52,phone case,Not happy with this phone case at all. It broke on the second day. Asked for a refund.,2,negative
+83,bluetooth speaker,Five stars for this bluetooth speaker. Delivery was fast. No complaints at all.,5,positive
+359,office chair,Fantastic office chair! It feels sturdy and well made. Would buy again.,4,positive
+788,phone case,This phone case stopped working after a week. It is uncomfortable after ten minutes. Would not recommend.,2,negative
+597,wireless earbuds,The wireless earbuds arrived early and works perfectly. Delivery was fast. No complaints at all.,4,positive
+503,phone case,Absolutely love this phone case. It does exactly what it promises. Great value for money.,5,positive
+779,coffee maker,"Great coffee maker, worth every penny. It does exactly what it promises. Highly recommend.",5,positive
+463,water bottle,This water bottle exceeded my expectations. It feels sturdy and well made. My family loves it too.,4,positive
+338,backpack,This backpack stopped working after a week. It overheats quickly. Not buying this brand again.,1,negative
+533,office chair,Absolutely love this office chair. Battery life is amazing. Great value for money.,5,positive
+377,office chair,"Really happy with this office chair. It looks premium, though the price is a bit high. Great value for money.",5,positive
+437,water bottle,Really happy with this water bottle. It is very comfortable to use all day. Totally worth it.,5,positive
+594,laptop stand,Terrible laptop stand. It broke on the second day. Not buying this brand again.,1,negative
+397,running shoes,Five stars for this running shoes. It looks premium. My family loves it too.,4,positive
+177,desk lamp,This desk lamp exceeded my expectations. The sound is crisp and clear. No complaints at all.,5,positive
+782,water bottle,Not happy with this water bottle at all. Battery drains in a few hours. Not buying this brand again.,2,negative
+158,water bottle,The water bottle arrived damaged. It overheats quickly. Returning it.,2,negative
+699,wireless earbuds,"Great wireless earbuds, worth every penny. It was easy to set up. My family loves it too.",5,positive
+538,wireless earbuds,The wireless earbuds arrived damaged. Customer service never replied. Not buying this brand again.,1,negative
+285,wireless earbuds,Five stars for this wireless earbuds. The sound is crisp and clear. Highly recommend.,4,positive
+287,power bank,"Great power bank, worth every penny. It is very comfortable to use all day, although the colour is slightly different. Great value for money.",5,positive
+509,yoga mat,Really happy with this yoga mat. It does exactly what it promises. Totally worth it.,4,positive
+92,yoga mat,Worst yoga mat I have ever owned. Setup was confusing. Not buying this brand again.,2,negative
+248,coffee maker,The coffee maker arrived damaged. It overheats quickly. Not buying this brand again.,1,negative
+286,smart watch,This smart watch stopped working after a week. Setup was confusing. Would not recommend.,2,negative
+700,backpack,Worst backpack I have ever owned. Setup was confusing. Would not recommend.,1,negative
+283,office chair,Five stars for this office chair. Delivery was fast. Great value for money.,5,positive
+684,air fryer,The air fryer is poor quality. It broke on the second day. Not buying this brand again.,1,negative
+105,wireless earbuds,Really happy with this wireless earbuds. It is very comfortable to use all day. Great value for money.,5,positive
+387,power bank,Absolutely love this power bank. It is very comfortable to use all day. Would buy again.,5,positive
+204,desk lamp,The desk lamp arrived damaged. Battery drains in a few hours. Asked for a refund.,1,negative
+349,running shoes,"Great running shoes, worth every penny. The sound is crisp and clear. Totally worth it.",5,positive
+142,water bottle,Do not waste your money on this water bottle. Customer service never replied. Would not recommend.,1,negative
+714,phone case,The phone case is poor quality. It overheats quickly. Very poor value.,1,negative
+188,mechanical keyboard,The mechanical keyboard is poor quality. Delivery took three weeks. Would not recommend.,1,negative
+290,running shoes,Really disappointed with this running shoes. The sound keeps cutting out. Returning it.,2,negative
+709,coffee maker,"This coffee maker exceeded my expectations. The build quality is excellent, even though the manual is short. Great value for money.",5,positive
+275,office chair,Really happy with this office chair. It was easy to set up. My family loves it too.,5,positive
+438,smart watch,The smart watch is poor quality. The sound keeps cutting out. Very poor value.,2,negative
+589,running shoes,Really happy with this running shoes. It looks premium. Great value for money.,5,positive
+130,mechanical keyboard,Do not waste your money on this mechanical keyboard. The sound keeps cutting out. Returning it.,1,negative
+300,phone case,Worst phone case I have ever owned. The material feels cheap. Not buying this brand again.,2,negative
+334,coffee maker,Terrible coffee maker. Setup was confusing. Avoid.,1,negative
+219,air fryer,This air fryer exceeded my expectations. Delivery was fast. No complaints at all.,4,positive
+601,running shoes,"Five stars for this running shoes. It was easy to set up, even though the manual is short. Highly recommend.",4,positive
+55,laptop stand,"Best laptop stand I have bought in years. It feels sturdy and well made, even though the manual is short. Highly recommend.",4,positive
+748,power bank,Do not waste your money on this power bank. Delivery took three weeks. Would not recommend.,2,negative
+743,office chair,Best office chair I have bought in years. The sound is crisp and clear. Highly recommend.,4,positive
+578,power bank,Worst power bank I have ever owned. It broke on the second day. Would not recommend.,2,negative
+646,power bank,The power bank arrived damaged. The sound keeps cutting out. Asked for a refund.,2,negative
+761,smart watch,The smart watch arrived early and works perfectly. The sound is crisp and clear. Great value for money.,4,positive
+613,laptop stand,"Best laptop stand I have bought in years. Customer service was quick and helpful, but the packaging could be better. Would buy again.",5,positive
+336,power bank,Do not waste your money on this power bank. The sound keeps cutting out. Very poor value.,2,negative
+193,running shoes,"Best running shoes I have bought in years. It does exactly what it promises, although the colour is slightly different. Totally worth it.",4,positive
+480,yoga mat,The yoga mat arrived damaged. The sound keeps cutting out. Avoid.,2,negative
+663,wireless earbuds,The wireless earbuds arrived early and works perfectly. The sound is crisp and clear. Highly recommend.,5,positive
+61,yoga mat,"Really happy with this yoga mat. The build quality is excellent, although the colour is slightly different. Totally worth it.",5,positive
+511,coffee maker,Fantastic coffee maker! It was easy to set up. Great value for money.,4,positive
+296,laptop stand,This laptop stand stopped working after a week. Delivery took three weeks. Very poor value.,1,negative
+4,mechanical keyboard,The mechanical keyboard arrived damaged. Customer service never replied. Avoid.,2,negative
+592,bluetooth speaker,Not happy with this bluetooth speaker at all. It is uncomfortable after ten minutes. Returning it.,2,negative
+381,power bank,"Really happy with this power bank. It was easy to set up, although the colour is slightly different. Would buy again.",4,positive
+364,air fryer,Worst air fryer I have ever owned. It does not match the description. Would not recommend.,2,negative
+3,wireless earbuds,"Absolutely love this wireless earbuds. Battery life is amazing, but the packaging could be better. No complaints at all.",4,positive
+97,mechanical keyboard,Best mechanical keyboard I have bought in years. Battery life is amazing. My family loves it too.,5,positive
+729,phone case,This phone case exceeded my expectations. Battery life is amazing. Highly recommend.,4,positive
+210,wireless earbuds,The wireless earbuds arrived damaged. It broke on the second day. Asked for a refund.,1,negative
+279,coffee maker,"Great coffee maker, worth every penny. It was easy to set up. No complaints at all.",4,positive
+799,mechanical keyboard,This mechanical keyboard exceeded my expectations. The sound is crisp and clear. Highly recommend.,5,positive
+307,office chair,Really happy with this office chair. It feels sturdy and well made. No complaints at all.,5,positive
+756,water bottle,Worst water bottle I have ever owned. Delivery took three weeks. Not buying this brand again.,1,negative
+773,mechanical keyboard,Absolutely love this mechanical keyboard. It is very comfortable to use all day. Totally worth it.,5,positive
+440,office chair,Not happy with this office chair at all. It is uncomfortable after ten minutes. Returning it.,1,negative
+617,coffee maker,"Five stars for this coffee maker. The build quality is excellent, although the colour is slightly different. No complaints at all.",4,positive
+120,office chair,Do not waste your money on this office chair. Battery drains in a few hours. Would not recommend.,2,negative
+393,water bottle,Really happy with this water bottle. It does exactly what it promises. Would buy again.,4,positive
+644,laptop stand,Worst laptop stand I have ever owned. Battery drains in a few hours. Would not recommend.,2,negative
+562,phone case,This phone case stopped working after a week. It broke on the second day. Not buying this brand again.,2,negative
+737,bluetooth speaker,Five stars for this bluetooth speaker. Battery life is amazing. Great value for money.,4,positive
+666,yoga mat,Do not waste your money on this yoga mat. Setup was confusing. Would not recommend.,2,negative
+51,power bank,Best power bank I have bought in years. It does exactly what it promises. No complaints at all.,4,positive
+295,wireless earbuds,Best wireless earbuds I have bought in years. It is very comfortable to use all day. No complaints at all.,5,positive
+357,office chair,Really happy with this office chair. Battery life is amazing. Great value for money.,5,positive
+429,water bottle,Five stars for this water bottle. The build quality is excellent. Great value for money.,4,positive
+390,power bank,Terrible power bank. It overheats quickly. Avoid.,2,negative
+612,air fryer,Not happy with this air fryer at all. It does not match the description. Asked for a refund.,1,negative
+380,mechanical keyboard,Worst mechanical keyboard I have ever owned. Customer service never replied. Asked for a refund.,2,negative
+412,smart watch,The smart watch arrived damaged. Setup was confusing. Asked for a refund.,2,negative
+302,running shoes,This running shoes stopped working after a week. It does not match the description. Not buying this brand again.,2,negative
+686,yoga mat,The yoga mat is poor quality. It broke on the second day. Not buying this brand again.,2,negative
+196,coffee maker,Do not waste your money on this coffee maker. Setup was confusing. Very poor value.,2,negative
+394,backpack,The backpack arrived damaged. It is uncomfortable after ten minutes. Very poor value.,2,negative
+797,desk lamp,The desk lamp arrived early and works perfectly. It is very comfortable to use all day. Great value for money.,4,positive
+247,office chair,This office chair exceeded my expectations. The build quality is excellent. Great value for money.,4,positive
+411,air fryer,Absolutely love this air fryer. Battery life is amazing. Great value for money.,4,positive
+618,wireless earbuds,Worst wireless earbuds I have ever owned. The material feels cheap. Would not recommend.,1,negative
+749,yoga mat,Absolutely love this yoga mat. Customer service was quick and helpful. My family loves it too.,5,positive
+220,mechanical keyboard,The mechanical keyboard is poor quality. Delivery took three weeks. Not buying this brand again.,1,negative
+272,desk lamp,The desk lamp arrived damaged. Setup was confusing. Very poor value.,1,negative
+358,yoga mat,This yoga mat stopped working after a week. Setup was confusing. Returning it.,2,negative
+780,bluetooth speaker,Terrible bluetooth speaker. The material feels cheap. Asked for a refund.,2,negative
+448,wireless earbuds,Do not waste your money on this wireless earbuds. It overheats quickly. Avoid.,2,negative
+190,mechanical keyboard,The mechanical keyboard is poor quality. The material feels cheap. Not buying this brand again.,2,negative
+568,water bottle,The water bottle arrived damaged. It broke on the second day. Very poor value.,1,negative
+268,office chair,Not happy with this office chair at all. It broke on the second day. Avoid.,2,negative
+442,running shoes,Not happy with this running shoes at all. Customer service never replied. Avoid.,1,negative
+2,coffee maker,This coffee maker stopped working after a week. It overheats quickly. Returning it.,2,negative
+134,mechanical keyboard,Terrible mechanical keyboard. Delivery took three weeks. Returning it.,1,negative
+544,wireless earbuds,Really disappointed with this wireless earbuds. The sound keeps cutting out. Returning it.,2,negative
+96,coffee maker,Terrible coffee maker. Customer service never replied. Avoid.,1,negative
+121,running shoes,Five stars for this running shoes. It does exactly what it promises. Great value for money.,5,positive
+516,phone case,Worst phone case I have ever owned. It is uncomfortable after ten minutes. Not buying this brand again.,2,negative
+40,desk lamp,This desk lamp stopped working after a week. The material feels cheap. Avoid.,2,negative
+488,water bottle,The water bottle arrived damaged. Battery drains in a few hours. Avoid.,2,negative
+182,office chair,Not happy with this office chair at all. It is uncomfortable after ten minutes. Asked for a refund.,1,negative
+99,power bank,Absolutely love this power bank. It does exactly what it promises. Highly recommend.,5,positive
+723,air fryer,Five stars for this air fryer. Customer service was quick and helpful. Great value for money.,5,positive
+430,phone case,Do not waste your money on this phone case. It broke on the second day. Asked for a refund.,2,negative
+517,bluetooth speaker,"Great bluetooth speaker, worth every penny. Battery life is amazing. Would buy again.",5,positive
+208,smart watch,Really disappointed with this smart watch. The sound keeps cutting out. Asked for a refund.,2,negative
+17,phone case,"Really happy with this phone case. Battery life is amazing, even though the manual is short. Would buy again.",5,positive
+687,running shoes,"Great running shoes, worth every penny. It feels sturdy and well made. Highly recommend.",5,positive
+136,wireless earbuds,The wireless earbuds is poor quality. Delivery took three weeks. Returning it.,1,negative
+395,laptop stand,"The laptop stand arrived early and works perfectly. Battery life is amazing, although the colour is slightly different. Great value for money.",5,positive
+655,laptop stand,The laptop stand arrived early and works perfectly. Customer service was quick and helpful. Totally worth it.,4,positive
+575,running shoes,Fantastic running shoes! Customer service was quick and helpful. Totally worth it.,5,positive
+71,yoga mat,"Best yoga mat I have bought in years. Customer service was quick and helpful, although the colour is slightly different. Great value for money.",5,positive
+465,backpack,"The backpack arrived early and works perfectly. The sound is crisp and clear, even though the manual is short. Great value for money.",5,positive
+351,bluetooth speaker,"Really happy with this bluetooth speaker. Delivery was fast, though the price is a bit high. No complaints at all.",5,positive
+172,office chair,Worst office chair I have ever owned. It is uncomfortable after ten minutes. Avoid.,1,negative
+626,coffee maker,Terrible coffee maker. The material feels cheap. Not buying this brand again.,2,negative
+524,running shoes,Not happy with this running shoes at all. It does not match the description. Not buying this brand again.,2,negative
+187,laptop stand,Five stars for this laptop stand. The sound is crisp and clear. My family loves it too.,5,positive
+147,phone case,"This phone case exceeded my expectations. It feels sturdy and well made, although the colour is slightly different. My family loves it too.",4,positive
+566,office chair,The office chair is poor quality. Setup was confusing. Would not recommend.,1,negative
+630,desk lamp,This desk lamp stopped working after a week. The sound keeps cutting out. Avoid.,1,negative
+175,wireless earbuds,"Great wireless earbuds, worth every penny. It is very comfortable to use all day. Would buy again.",4,positive
+571,water bottle,This water bottle exceeded my expectations. It does exactly what it promises. Highly recommend.,4,positive
+483,smart watch,Five stars for this smart watch. It does exactly what it promises. My family loves it too.,5,positive
+460,coffee maker,Not happy with this coffee maker at all. The material feels cheap. Asked for a refund.,1,negative
+222,mechanical keyboard,Worst mechanical keyboard I have ever owned. Battery drains in a few hours. Returning it.,2,negative
+766,mechanical keyboard,This mechanical keyboard stopped working after a week. The sound keeps cutting out. Very poor value.,2,negative
+291,water bottle,"Great water bottle, worth every penny. It was easy to set up, though the price is a bit high. Totally worth it.",4,positive
+674,desk lamp,Really disappointed with this desk lamp. Customer service never replied. Would not recommend.,2,negative
+733,smart watch,The smart watch arrived early and works perfectly. Delivery was fast. Totally worth it.,4,positive
+600,backpack,The backpack is poor quality. Battery drains in a few hours. Returning it.,1,negative
+185,bluetooth speaker,"Great bluetooth speaker, worth every penny. Customer service was quick and helpful. My family loves it too.",5,positive
+265,bluetooth speaker,Best bluetooth speaker I have bought in years. The sound is crisp and clear. No complaints at all.,4,positive
+171,mechanical keyboard,Best mechanical keyboard I have bought in years. It does exactly what it promises. Great value for money.,4,positive
+58,laptop stand,This laptop stand stopped working after a week. It overheats quickly. Asked for a refund.,2,negative
+151,power bank,The power bank arrived early and works perfectly. The sound is crisp and clear. Highly recommend.,4,positive
+615,water bottle,"Fantastic water bottle! It does exactly what it promises, even though the manual is short. No complaints at all.",4,positive
+757,bluetooth speaker,Absolutely love this bluetooth speaker. It feels sturdy and well made. No complaints at all.,5,positive
+653,laptop stand,Five stars for this laptop stand. It was easy to set up. Would buy again.,4,positive
+755,mechanical keyboard,Fantastic mechanical keyboard! Battery life is amazing. Highly recommend.,4,positive
+131,running shoes,"Best running shoes I have bought in years. Delivery was fast, even though the manual is short. Highly recommend.",4,positive
+45,bluetooth speaker,Best bluetooth speaker I have bought in years. It is very comfortable to use all day. Would buy again.,5,positive
+250,phone case,Really disappointed with this phone case. Delivery took three weeks. Returning it.,2,negative
+23,air fryer,Really happy with this air fryer. It feels sturdy and well made. Highly recommend.,4,positive
+421,phone case,Five stars for this phone case. Customer service was quick and helpful. Highly recommend.,4,positive
+166,bluetooth speaker,Terrible bluetooth speaker. It is uncomfortable after ten minutes. Asked for a refund.,1,negative
+764,backpack,The backpack is poor quality. The sound keeps cutting out. Not buying this brand again.,1,negative
+570,bluetooth speaker,Terrible bluetooth speaker. The sound keeps cutting out. Asked for a refund.,2,negative
+491,laptop stand,"Best laptop stand I have bought in years. The sound is crisp and clear, but the packaging could be better. No complaints at all.",5,positive
+591,running shoes,"Great running shoes, worth every penny. It does exactly what it promises, but the packaging could be better. Would buy again.",5,positive
+117,wireless earbuds,"The wireless earbuds arrived early and works perfectly. Delivery was fast, even though the manual is short. Totally worth it.",5,positive
+731,power bank,"Five stars for this power bank. It does exactly what it promises, but the packaging could be better. My family loves it too.",5,positive
+425,desk lamp,The desk lamp arrived early and works perfectly. It feels sturdy and well made. My family loves it too.,5,positive
+585,bluetooth speaker,Absolutely love this bluetooth speaker. It was easy to set up. Highly recommend.,4,positive
+122,wireless earbuds,Worst wireless earbuds I have ever owned. The sound keeps cutting out. Asked for a refund.,2,negative
+371,yoga mat,Absolutely love this yoga mat. It was easy to set up. No complaints at all.,5,positive
+162,laptop stand,Really disappointed with this laptop stand. It does not match the description. Asked for a refund.,1,negative
+192,power bank,Worst power bank I have ever owned. It broke on the second day. Asked for a refund.,2,negative
+154,coffee maker,The coffee maker arrived damaged. Delivery took three weeks. Returning it.,2,negative
+763,yoga mat,Fantastic yoga mat! It feels sturdy and well made. Would buy again.,4,positive
+682,smart watch,Do not waste your money on this smart watch. Delivery took three weeks. Would not recommend.,2,negative
+641,laptop stand,Absolutely love this laptop stand. It is very comfortable to use all day. Great value for money.,4,positive
+715,backpack,Absolutely love this backpack. Battery life is amazing. Highly recommend.,4,positive
+236,backpack,The backpack is poor quality. The material feels cheap. Asked for a refund.,2,negative
+796,power bank,The power bank is poor quality. It is uncomfortable after ten minutes. Avoid.,2,negative
+451,air fryer,"The air fryer arrived early and works perfectly. It was easy to set up, but the packaging could be better. No complaints at all.",4,positive
+143,coffee maker,Best coffee maker I have bought in years. It was easy to set up. Would buy again.,4,positive
+651,air fryer,Five stars for this air fryer. It does exactly what it promises. Great value for money.,5,positive
+7,phone case,This phone case exceeded my expectations. The sound is crisp and clear. No complaints at all.,5,positive
+494,bluetooth speaker,Not happy with this bluetooth speaker at all. It is uncomfortable after ten minutes. Avoid.,1,negative
+689,desk lamp,"Five stars for this desk lamp. It looks premium, though the price is a bit high. Great value for money.",5,positive
+354,smart watch,Really disappointed with this smart watch. Battery drains in a few hours. Avoid.,1,negative
+362,coffee maker,Terrible coffee maker. The sound keeps cutting out. Very poor value.,2,negative
+416,smart watch,Worst smart watch I have ever owned. It overheats quickly. Avoid.,2,negative
+529,mechanical keyboard,"Great mechanical keyboard, worth every penny. Customer service was quick and helpful, even though the manual is short. Would buy again.",5,positive
+656,yoga mat,The yoga mat is poor quality. The sound keeps cutting out. Not buying this brand again.,1,negative
+667,water bottle,Fantastic water bottle! It looks premium. No complaints at all.,4,positive
+258,water bottle,This water bottle stopped working after a week. Setup was confusing. Not buying this brand again.,2,negative
+530,bluetooth speaker,Terrible bluetooth speaker. It does not match the description. Not buying this brand again.,2,negative
+80,air fryer,Terrible air fryer. Customer service never replied. Avoid.,2,negative
+602,bluetooth speaker,Really disappointed with this bluetooth speaker. Setup was confusing. Very poor value.,2,negative
+658,air fryer,Worst air fryer I have ever owned. The material feels cheap. Not buying this brand again.,2,negative
+388,power bank,Really disappointed with this power bank. The material feels cheap. Would not recommend.,1,negative
+386,air fryer,Really disappointed with this air fryer. Setup was confusing. Avoid.,1,negative
+179,running shoes,Really happy with this running shoes. Customer service was quick and helpful. Great value for money.,4,positive
+584,laptop stand,Do not waste your money on this laptop stand. It overheats quickly. Asked for a refund.,2,negative
+558,backpack,This backpack stopped working after a week. The material feels cheap. Would not recommend.,1,negative
+669,water bottle,Fantastic water bottle! The build quality is excellent. Would buy again.,4,positive
+678,desk lamp,Do not waste your money on this desk lamp. It broke on the second day. Not buying this brand again.,2,negative
+281,desk lamp,Best desk lamp I have bought in years. Delivery was fast. Totally worth it.,5,positive
+534,yoga mat,This yoga mat stopped working after a week. It overheats quickly. Avoid.,1,negative
+106,office chair,The office chair arrived damaged. It broke on the second day. Avoid.,2,negative
+332,air fryer,The air fryer arrived damaged. It is uncomfortable after ten minutes. Very poor value.,1,negative
+41,water bottle,"This water bottle exceeded my expectations. Customer service was quick and helpful, though the price is a bit high. Would buy again.",5,positive
+48,mechanical keyboard,Not happy with this mechanical keyboard at all. The material feels cheap. Returning it.,2,negative
+466,running shoes,Not happy with this running shoes at all. It overheats quickly. Avoid.,2,negative
+481,phone case,"Great phone case, worth every penny. It looks premium. Totally worth it.",4,positive
+398,smart watch,Not happy with this smart watch at all. Customer service never replied. Returning it.,1,negative
+370,mechanical keyboard,Do not waste your money on this mechanical keyboard. It is uncomfortable after ten minutes. Very poor value.,2,negative
+531,desk lamp,The desk lamp arrived early and works perfectly. It is very comfortable to use all day. Totally worth it.,4,positive
+212,wireless earbuds,Not happy with this wireless earbuds at all. Customer service never replied. Asked for a refund.,1,negative
+44,laptop stand,Do not waste your money on this laptop stand. Setup was confusing. Avoid.,2,negative
+240,office chair,The office chair is poor quality. The sound keeps cutting out. Very poor value.,1,negative
+379,mechanical keyboard,This mechanical keyboard exceeded my expectations. The sound is crisp and clear. Totally worth it.,5,positive
+271,office chair,This office chair exceeded my expectations. It does exactly what it promises. My family loves it too.,5,positive
+65,phone case,"Great phone case, worth every penny. The build quality is excellent. Highly recommend.",5,positive
+238,backpack,The backpack arrived damaged. Battery drains in a few hours. Asked for a refund.,1,negative
+500,desk lamp,Terrible desk lamp. Customer service never replied. Very poor value.,1,negative
+225,yoga mat,Best yoga mat I have bought in years. It is very comfortable to use all day. Would buy again.,5,positive
+42,coffee maker,The coffee maker is poor quality. Delivery took three weeks. Asked for a refund.,1,negative
+691,office chair,Best office chair I have bought in years. It feels sturdy and well made. Great value for money.,5,positive
+496,yoga mat,Terrible yoga mat. The sound keeps cutting out. Would not recommend.,2,negative
+150,smart watch,Worst smart watch I have ever owned. Delivery took three weeks. Returning it.,1,negative
+636,wireless earbuds,Not happy with this wireless earbuds at all. It broke on the second day. Returning it.,1,negative
+710,phone case,Terrible phone case. The sound keeps cutting out. Avoid.,2,negative
+184,coffee maker,This coffee maker stopped working after a week. It does not match the description. Avoid.,1,negative
+164,bluetooth speaker,This bluetooth speaker stopped working after a week. Setup was confusing. Avoid.,2,negative
+692,air fryer,The air fryer is poor quality. Setup was confusing. Not buying this brand again.,1,negative
+681,mechanical keyboard,Really happy with this mechanical keyboard. It is very comfortable to use all day. My family loves it too.,5,positive
+527,office chair,Really happy with this office chair. It looks premium. No complaints at all.,4,positive
+170,office chair,The office chair arrived damaged. Delivery took three weeks. Would not recommend.,1,negative
+629,mechanical keyboard,This mechanical keyboard exceeded my expectations. Customer service was quick and helpful. My family loves it too.,4,positive
+245,air fryer,"Really happy with this air fryer. The build quality is excellent, but the packaging could be better. Highly recommend.",4,positive
+11,water bottle,Really happy with this water bottle. Battery life is amazing. Highly recommend.,5,positive
+515,wireless earbuds,"Five stars for this wireless earbuds. It was easy to set up, though the price is a bit high. No complaints at all.",5,positive
+373,coffee maker,Five stars for this coffee maker. It feels sturdy and well made. My family loves it too.,5,positive
+407,water bottle,"Absolutely love this water bottle. Delivery was fast, though the price is a bit high. Great value for money.",4,positive
+93,bluetooth speaker,Really happy with this bluetooth speaker. Customer service was quick and helpful. My family loves it too.,5,positive
+523,smart watch,Fantastic smart watch! Battery life is amazing. Highly recommend.,4,positive
+514,office chair,Worst office chair I have ever owned. It does not match the description. Returning it.,2,negative
+476,coffee maker,This coffee maker stopped working after a week. Setup was confusing. Avoid.,2,negative
+696,smart watch,The smart watch is poor quality. Delivery took three weeks. Returning it.,2,negative
+739,desk lamp,Fantastic desk lamp! It feels sturdy and well made. Totally worth it.,4,positive
+604,running shoes,Terrible running shoes. It broke on the second day. Would not recommend.,2,negative
+229,laptop stand,The laptop stand arrived early and works perfectly. Battery life is amazing. My family loves it too.,4,positive
+402,water bottle,Do not waste your money on this water bottle. Customer service never replied. Not buying this brand again.,1,negative
+375,air fryer,Really happy with this air fryer. Customer service was quick and helpful. My family loves it too.,5,positive
+153,water bottle,"Great water bottle, worth every penny. Delivery was fast. Great value for money.",5,positive
+484,smart watch,The smart watch arrived damaged. The sound keeps cutting out. Returning it.,1,negative
+553,water bottle,"Absolutely love this water bottle. It looks premium, although the colour is slightly different. Totally worth it.",5,positive
+557,office chair,"Great office chair, worth every penny. Delivery was fast. Highly recommend.",4,positive
+267,air fryer,"Great air fryer, worth every penny. The build quality is excellent, though the price is a bit high. Great value for money.",4,positive
+728,yoga mat,Really disappointed with this yoga mat. It broke on the second day. Would not recommend.,2,negative
+38,water bottle,The water bottle arrived damaged. Customer service never replied. Returning it.,1,negative
+218,mechanical keyboard,This mechanical keyboard stopped working after a week. Delivery took three weeks. Avoid.,2,negative
+605,power bank,"Great power bank, worth every penny. The build quality is excellent. No complaints at all.",4,positive
+415,air fryer,"The air fryer arrived early and works perfectly. It feels sturdy and well made, although the colour is slightly different. Highly recommend.",4,positive
+593,water bottle,Best water bottle I have bought in years. Delivery was fast. My family loves it too.,4,positive
+596,air fryer,Really disappointed with this air fryer. It broke on the second day. Would not recommend.,1,negative
+795,wireless earbuds,"Great wireless earbuds, worth every penny. It looks premium. No complaints at all.",4,positive
+647,wireless earbuds,Really happy with this wireless earbuds. Delivery was fast. Would buy again.,5,positive
+520,backpack,This backpack stopped working after a week. It broke on the second day. Very poor value.,2,negative
+20,office chair,Do not waste your money on this office chair. Setup was confusing. Very poor value.,2,negative
+78,backpack,Not happy with this backpack at all. Battery drains in a few hours. Not buying this brand again.,2,negative
+79,air fryer,Really happy with this air fryer. It is very comfortable to use all day. Totally worth it.,5,positive
+642,wireless earbuds,Not happy with this wireless earbuds at all. The material feels cheap. Avoid.,1,negative
+270,laptop stand,The laptop stand arrived damaged. It broke on the second day. Would not recommend.,1,negative
+202,laptop stand,Do not waste your money on this laptop stand. Delivery took three weeks. Returning it.,2,negative
+552,desk lamp,This desk lamp stopped working after a week. Customer service never replied. Very poor value.,2,negative
+144,phone case,Worst phone case I have ever owned. It does not match the description. Avoid.,2,negative
+288,power bank,Really disappointed with this power bank. It is uncomfortable after ten minutes. Returning it.,2,negative
+84,water bottle,Terrible water bottle. Battery drains in a few hours. Would not recommend.,2,negative
+622,mechanical keyboard,The mechanical keyboard arrived damaged. It does not match the description. Returning it.,2,negative
+758,yoga mat,Worst yoga mat I have ever owned. It overheats quickly. Asked for a refund.,1,negative
+180,water bottle,This water bottle stopped working after a week. Delivery took three weeks. Asked for a refund.,2,negative
+112,water bottle,Terrible water bottle. It broke on the second day. Returning it.,1,negative
+565,laptop stand,Absolutely love this laptop stand. It was easy to set up. Would buy again.,5,positive
+732,coffee maker,This coffee maker stopped working after a week. It is uncomfortable after ten minutes. Avoid.,2,negative
+789,wireless earbuds,Fantastic wireless earbuds! It feels sturdy and well made. Great value for money.,5,positive
+368,coffee maker,Do not waste your money on this coffee maker. The material feels cheap. Very poor value.,1,negative
+457,yoga mat,The yoga mat arrived early and works perfectly. The sound is crisp and clear. Highly recommend.,4,positive
+474,mechanical keyboard,Do not waste your money on this mechanical keyboard. It does not match the description. Very poor value.,1,negative
+492,water bottle,Not happy with this water bottle at all. It is uncomfortable after ten minutes. Returning it.,1,negative
+340,yoga mat,Really disappointed with this yoga mat. The material feels cheap. Returning it.,1,negative
+138,coffee maker,Terrible coffee maker. It does not match the description. Would not recommend.,1,negative
+369,running shoes,Absolutely love this running shoes. Delivery was fast. Would buy again.,5,positive
+284,coffee maker,Do not waste your money on this coffee maker. It does not match the description. Asked for a refund.,2,negative
+447,water bottle,"Absolutely love this water bottle. It is very comfortable to use all day, although the colour is slightly different. Highly recommend.",4,positive
+657,laptop stand,The laptop stand arrived early and works perfectly. It feels sturdy and well made. My family loves it too.,5,positive
+753,bluetooth speaker,"Great bluetooth speaker, worth every penny. It is very comfortable to use all day, although the colour is slightly different. Would buy again.",4,positive
+253,coffee maker,"Five stars for this coffee maker. The sound is crisp and clear, but the packaging could be better. Would buy again.",5,positive
+321,office chair,Fantastic office chair! Delivery was fast. No complaints at all.,4,positive
+5,water bottle,Absolutely love this water bottle. It was easy to set up. My family loves it too.,5,positive
+173,bluetooth speaker,Absolutely love this bluetooth speaker. It was easy to set up. No complaints at all.,5,positive
+439,bluetooth speaker,This bluetooth speaker exceeded my expectations. Delivery was fast. My family loves it too.,4,positive
+324,power bank,This power bank stopped working after a week. It broke on the second day. Would not recommend.,2,negative
+374,backpack,Worst backpack I have ever owned. Customer service never replied. Asked for a refund.,2,negative
+746,office chair,This office chair stopped working after a week. Delivery took three weeks. Not buying this brand again.,1,negative
+580,mechanical keyboard,Do not waste your money on this mechanical keyboard. Delivery took three weeks. Would not recommend.,2,negative
+157,yoga mat,"Absolutely love this yoga mat. Delivery was fast, even though the manual is short. My family loves it too.",4,positive
+599,wireless earbuds,"Absolutely love this wireless earbuds. Customer service was quick and helpful, though the price is a bit high. My family loves it too.",4,positive
+711,water bottle,Best water bottle I have bought in years. It was easy to set up. Great value for money.,4,positive
+314,desk lamp,The desk lamp is poor quality. It broke on the second day. Avoid.,2,negative
+676,office chair,Terrible office chair. It broke on the second day. Not buying this brand again.,1,negative
+752,air fryer,Not happy with this air fryer at all. Battery drains in a few hours. Returning it.,1,negative
+337,yoga mat,"This yoga mat exceeded my expectations. It looks premium, even though the manual is short. Would buy again.",5,positive
+462,desk lamp,Not happy with this desk lamp at all. It is uncomfortable after ten minutes. Not buying this brand again.,1,negative
+498,bluetooth speaker,Worst bluetooth speaker I have ever owned. The sound keeps cutting out. Returning it.,2,negative
+326,coffee maker,Worst coffee maker I have ever owned. Battery drains in a few hours. Not buying this brand again.,2,negative
+750,mechanical keyboard,Not happy with this mechanical keyboard at all. Delivery took three weeks. Returning it.,1,negative
+72,smart watch,This smart watch stopped working after a week. It broke on the second day. Would not recommend.,2,negative
+635,coffee maker,Five stars for this coffee maker. Battery life is amazing. Highly recommend.,5,positive
+292,water bottle,Worst water bottle I have ever owned. Delivery took three weeks. Very poor value.,1,negative
+103,backpack,Absolutely love this backpack. It is very comfortable to use all day. Totally worth it.,4,positive
+241,power bank,"Absolutely love this power bank. It was easy to set up, but the packaging could be better. Totally worth it.",4,positive
+672,bluetooth speaker,Really disappointed with this bluetooth speaker. The sound keeps cutting out. Not buying this brand again.,1,negative
+738,laptop stand,The laptop stand is poor quality. The sound keeps cutting out. Returning it.,1,negative
+132,smart watch,Do not waste your money on this smart watch. The sound keeps cutting out. Asked for a refund.,2,negative
+366,backpack,The backpack is poor quality. The material feels cheap. Very poor value.,2,negative
+339,backpack,"Great backpack, worth every penny. It was easy to set up. Totally worth it.",5,positive
+499,wireless earbuds,This wireless earbuds exceeded my expectations. The build quality is excellent. Totally worth it.,4,positive
+595,running shoes,"Fantastic running shoes! It was easy to set up, although the colour is slightly different. My family loves it too.",5,positive
+203,power bank,Best power bank I have bought in years. Battery life is amazing. Great value for money.,5,positive
+101,bluetooth speaker,Best bluetooth speaker I have bought in years. It looks premium. Highly recommend.,5,positive
+257,running shoes,"This running shoes exceeded my expectations. It was easy to set up, although the colour is slightly different. No complaints at all.",4,positive
+69,smart watch,"Great smart watch, worth every penny. Battery life is amazing. Highly recommend.",5,positive
+781,backpack,Absolutely love this backpack. It does exactly what it promises. My family loves it too.,5,positive
+298,running shoes,The running shoes arrived damaged. Setup was confusing. Not buying this brand again.,1,negative
+75,mechanical keyboard,Fantastic mechanical keyboard! It is very comfortable to use all day. No complaints at all.,4,positive
+762,coffee maker,The coffee maker arrived damaged. It does not match the description. Not buying this brand again.,2,negative
+661,smart watch,The smart watch arrived early and works perfectly. Delivery was fast. Great value for money.,4,positive
+473,backpack,"Fantastic backpack! It is very comfortable to use all day, though the price is a bit high. Great value for money.",4,positive
+563,mechanical keyboard,"Best mechanical keyboard I have bought in years. The build quality is excellent, though the price is a bit high. Highly recommend.",5,positive
+56,office chair,The office chair is poor quality. Setup was confusing. Avoid.,2,negative
+581,water bottle,Best water bottle I have bought in years. It feels sturdy and well made. Would buy again.,4,positive
+688,desk lamp,Not happy with this desk lamp at all. Setup was confusing. Not buying this brand again.,1,negative
+186,smart watch,Really disappointed with this smart watch. Delivery took three weeks. Would not recommend.,1,negative
+118,mechanical keyboard,Terrible mechanical keyboard. It is uncomfortable after ten minutes. Asked for a refund.,2,negative
+199,water bottle,Best water bottle I have bought in years. It is very comfortable to use all day. No complaints at all.,5,positive
+259,bluetooth speaker,Five stars for this bluetooth speaker. It does exactly what it promises. No complaints at all.,5,positive
+632,water bottle,This water bottle stopped working after a week. The material feels cheap. Returning it.,2,negative
+227,office chair,The office chair arrived early and works perfectly. The sound is crisp and clear. My family loves it too.,4,positive
+189,phone case,"Five stars for this phone case. Battery life is amazing, even though the manual is short. No complaints at all.",5,positive
+165,air fryer,Really happy with this air fryer. It is very comfortable to use all day. Great value for money.,4,positive
+146,laptop stand,Do not waste your money on this laptop stand. It broke on the second day. Not buying this brand again.,1,negative
+525,coffee maker,"Great coffee maker, worth every penny. Customer service was quick and helpful. Highly recommend.",5,positive
+662,coffee maker,The coffee maker is poor quality. It is uncomfortable after ten minutes. Asked for a refund.,2,negative
+423,backpack,Fantastic backpack! Customer service was quick and helpful. Would buy again.,4,positive
+217,coffee maker,"Really happy with this coffee maker. The build quality is excellent, though the price is a bit high. No complaints at all.",4,positive
+353,wireless earbuds,Really happy with this wireless earbuds. Delivery was fast. Totally worth it.,5,positive
+744,air fryer,The air fryer arrived damaged. It is uncomfortable after ten minutes. Asked for a refund.,1,negative
+760,air fryer,The air fryer arrived damaged. It is uncomfortable after ten minutes. Very poor value.,1,negative
+216,office chair,Do not waste your money on this office chair. It does not match the description. Would not recommend.,1,negative
+313,backpack,"Great backpack, worth every penny. It feels sturdy and well made, but the packaging could be better. Highly recommend.",5,positive
+88,running shoes,Terrible running shoes. The material feels cheap. Returning it.,2,negative
+561,smart watch,"This smart watch exceeded my expectations. It looks premium, although the colour is slightly different. Would buy again.",5,positive
+551,office chair,The office chair arrived early and works perfectly. The sound is crisp and clear. Would buy again.,5,positive
+404,wireless earbuds,Do not waste your money on this wireless earbuds. It does not match the description. Very poor value.,1,negative
+611,wireless earbuds,"Fantastic wireless earbuds! It does exactly what it promises, even though the manual is short. Highly recommend.",5,positive
+587,bluetooth speaker,"This bluetooth speaker exceeded my expectations. It does exactly what it promises, although the colour is slightly different. Totally worth it.",5,positive
+6,coffee maker,Do not waste your money on this coffee maker. The sound keeps cutting out. Returning it.,1,negative
+43,bluetooth speaker,This bluetooth speaker exceeded my expectations. The build quality is excellent. No complaints at all.,4,positive
+127,smart watch,Best smart watch I have bought in years. It is very comfortable to use all day. My family loves it too.,5,positive
+145,wireless earbuds,Best wireless earbuds I have bought in years. It looks premium. Totally worth it.,5,positive
+569,smart watch,This smart watch exceeded my expectations. Delivery was fast. My family loves it too.,4,positive
+567,mechanical keyboard,Really happy with this mechanical keyboard. Battery life is amazing. Highly recommend.,5,positive
+12,smart watch,Worst smart watch I have ever owned. The sound keeps cutting out. Asked for a refund.,2,negative
+383,phone case,"Fantastic phone case! Delivery was fast, although the colour is slightly different. Highly recommend.",4,positive
+664,power bank,The power bank is poor quality. The sound keeps cutting out. Returning it.,2,negative
+747,laptop stand,"The laptop stand arrived early and works perfectly. It is very comfortable to use all day, but the packaging could be better. Highly recommend.",5,positive
+694,desk lamp,Not happy with this desk lamp at all. Battery drains in a few hours. Asked for a refund.,2,negative
+306,smart watch,Do not waste your money on this smart watch. The material feels cheap. Asked for a refund.,1,negative
+148,laptop stand,Really disappointed with this laptop stand. Setup was confusing. Would not recommend.,2,negative
+650,air fryer,Really disappointed with this air fryer. It is uncomfortable after ten minutes. Very poor value.,2,negative
+303,coffee maker,Absolutely love this coffee maker. The sound is crisp and clear. Totally worth it.,4,positive
+559,wireless earbuds,Absolutely love this wireless earbuds. It is very comfortable to use all day. Totally worth it.,5,positive
+401,running shoes,"Great running shoes, worth every penny. Delivery was fast, even though the manual is short. Great value for money.",5,positive
+765,mechanical keyboard,"Great mechanical keyboard, worth every penny. It feels sturdy and well made. Totally worth it.",5,positive
+140,water bottle,The water bottle arrived damaged. Delivery took three weeks. Avoid.,2,negative
+226,office chair,Worst office chair I have ever owned. It is uncomfortable after ten minutes. Avoid.,1,negative
+547,phone case,"Great phone case, worth every penny. It was easy to set up, but the packaging could be better. No complaints at all.",4,positive
+161,air fryer,"Great air fryer, worth every penny. It looks premium. Totally worth it.",5,positive
+486,bluetooth speaker,The bluetooth speaker is poor quality. Battery drains in a few hours. Avoid.,2,negative
+32,mechanical keyboard,The mechanical keyboard is poor quality. It is uncomfortable after ten minutes. Not buying this brand again.,2,negative
+677,smart watch,"Absolutely love this smart watch. It is very comfortable to use all day, although the colour is slightly different. Would buy again.",4,positive
+405,coffee maker,Fantastic coffee maker! It feels sturdy and well made. Totally worth it.,4,positive
+391,running shoes,"This running shoes exceeded my expectations. The sound is crisp and clear, though the price is a bit high. Totally worth it.",5,positive
+449,wireless earbuds,"Five stars for this wireless earbuds. Delivery was fast, though the price is a bit high. Highly recommend.",4,positive
+784,phone case,The phone case arrived damaged. Battery drains in a few hours. Would not recommend.,1,negative

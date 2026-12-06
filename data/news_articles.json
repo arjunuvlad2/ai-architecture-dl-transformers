@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "category": "technology",
+    "headline": "Chipmaker unveils new AI accelerator for data centres",
+    "body": "Chipmaker unveils new AI accelerator for data centres. Analysts expect demand for machine learning infrastructure to grow strongly. The company said the processor doubles training speed for deep learning models. Developers can access the tools through a public API from next month. Contact: press@example.com, published 2026-11-19."
+  },
+  {
+    "id": 2,
+    "category": "technology",
+    "headline": "Cloud provider cuts prices for GPU instances",
+    "body": "Cloud provider cuts prices for GPU instances. Engineers highlighted lower energy consumption and better software support. Analysts expect demand for machine learning infrastructure to grow strongly. Developers can access the tools through a public API from next month. Contact: press@example.com, published 2026-11-14."
+  },
+  {
+    "id": 3,
+    "category": "technology",
+    "headline": "Startup releases open-source language model for enterprises",
+    "body": "Startup releases open-source language model for enterprises. Engineers highlighted lower energy consumption and better software support. The company said the processor doubles training speed for deep learning models. Developers can access the tools through a public API from next month. Contact: press@example.com, published 2026-11-26."
+  },
+  {
+    "id": 4,
+    "category": "technology",
+    "headline": "Smartphone sales recover as new models launch",
+    "body": "Smartphone sales recover as new models launch. Analysts expect demand for machine learning infrastructure to grow strongly. Developers can access the tools through a public API from next month. Engineers highlighted lower energy consumption and better software support. Contact: press@example.com, published 2026-11-25."
+  },
+  {
+    "id": 5,
+    "category": "technology",
+    "headline": "Cybersecurity firm reports rise in phishing attacks",
+    "body": "Cybersecurity firm reports rise in phishing attacks. The company said the processor doubles training speed for deep learning models. Engineers highlighted lower energy consumption and better software support. Analysts expect demand for machine learning infrastructure to grow strongly. Contact: press@example.com, published 2026-11-25."
+  },
+  {
+    "id": 6,
+    "category": "finance",
+    "headline": "Central bank holds interest rates steady",
+    "body": "Central bank holds interest rates steady. The platform uses credit scoring models to approve loans within minutes. Economists said the decision reflects a cautious outlook on growth. Investors welcomed higher profits across banking and technology stocks. Contact: press@example.com, published 2026-11-19."
+  },
+  {
+    "id": 7,
+    "category": "finance",
+    "headline": "Stock markets rally on strong quarterly earnings",
+    "body": "Stock markets rally on strong quarterly earnings. Investors welcomed higher profits across banking and technology stocks. Economists said the decision reflects a cautious outlook on growth. Consumer prices for food and energy rose more slowly than expected. Contact: press@example.com, published 2026-11-16."
+  },
+  {
+    "id": 8,
+    "category": "finance",
+    "headline": "Bank announces digital lending platform for small businesses",
+    "body": "Bank announces digital lending platform for small businesses. Consumer prices for food and energy rose more slowly than expected. The platform uses credit scoring models to approve loans within minutes. Investors welcomed higher profits across banking and technology stocks. Contact: press@example.com, published 2026-11-22."
+  },
+  {
+    "id": 9,
+    "category": "finance",
+    "headline": "Inflation eases for the third consecutive month",
+    "body": "Inflation eases for the third consecutive month. Investors welcomed higher profits across banking and technology stocks. Economists said the decision reflects a cautious outlook on growth. Consumer prices for food and energy rose more slowly than expected. Contact: press@example.com, published 2026-11-22."
+  },
+  {
+    "id": 10,
+    "category": "finance",
+    "headline": "Insurance company invests in fraud detection analytics",
+    "body": "Insurance company invests in fraud detection analytics. Investors welcomed higher profits across banking and technology stocks. Consumer prices for food and energy rose more slowly than expected. Economists said the decision reflects a cautious outlook on growth. Contact: press@example.com, published 2026-11-23."
+  },
+  {
+    "id": 11,
+    "category": "health",
+    "headline": "Hospital adopts AI system for faster radiology reports",
+    "body": "Hospital adopts AI system for faster radiology reports. Researchers tracked thousands of adults over ten years. Clinics will offer free blood sugar tests in rural districts. Patients reported fewer hospital visits after using the devices. Contact: press@example.com, published 2026-11-19."
+  },
+  {
+    "id": 12,
+    "category": "health",
+    "headline": "New study links sleep quality to heart health",
+    "body": "New study links sleep quality to heart health. Clinics will offer free blood sugar tests in rural districts. Researchers tracked thousands of adults over ten years. Doctors said the system reduced waiting times for scan results. Contact: press@example.com, published 2026-11-12."
+  },
+  {
+    "id": 13,
+    "category": "health",
+    "headline": "Government expands diabetes screening programme",
+    "body": "Government expands diabetes screening programme. Researchers tracked thousands of adults over ten years. Doctors said the system reduced waiting times for scan results. Patients reported fewer hospital visits after using the devices. Contact: press@example.com, published 2026-11-13."
+  },
+  {
+    "id": 14,
+    "category": "health",
+    "headline": "Pharmaceutical firm completes vaccine trial",
+    "body": "Pharmaceutical firm completes vaccine trial. Patients reported fewer hospital visits after using the devices. Clinics will offer free blood sugar tests in rural districts. Researchers tracked thousands of adults over ten years. Contact: press@example.com, published 2026-11-18."
+  },
+  {
+    "id": 15,
+    "category": "health",
+    "headline": "Wearable devices help monitor patients at home",
+    "body": "Wearable devices help monitor patients at home. Patients reported fewer hospital visits after using the devices. Doctors said the system reduced waiting times for scan results. Researchers tracked thousands of adults over ten years. Contact: press@example.com, published 2026-11-10."
+  },
+  {
+    "id": 16,
+    "category": "sports",
+    "headline": "National team wins cricket series in final over",
+    "body": "National team wins cricket series in final over. The winner credited months of altitude training for the result. Fans celebrated late into the night after the dramatic finish. The coach praised the player's pace and finishing ability. Contact: press@example.com, published 2026-11-15."
+  },
+  {
+    "id": 17,
+    "category": "sports",
+    "headline": "Marathon record broken in cool morning conditions",
+    "body": "Marathon record broken in cool morning conditions. Fans celebrated late into the night after the dramatic finish. The winner credited months of altitude training for the result. The coach praised the player's pace and finishing ability. Contact: press@example.com, published 2026-11-14."
+  },
+  {
+    "id": 18,
+    "category": "sports",
+    "headline": "Football club signs young striker on five-year deal",
+    "body": "Football club signs young striker on five-year deal. Organisers expect record ticket sales for the event. The coach praised the player's pace and finishing ability. Fans celebrated late into the night after the dramatic finish. Contact: press@example.com, published 2026-11-17."
+  },
+  {
+    "id": 19,
+    "category": "sports",
+    "headline": "Tennis star returns from injury with straight-sets win",
+    "body": "Tennis star returns from injury with straight-sets win. Fans celebrated late into the night after the dramatic finish. Organisers expect record ticket sales for the event. The coach praised the player's pace and finishing ability. Contact: press@example.com, published 2026-11-25."
+  },
+  {
+    "id": 20,
+    "category": "sports",
+    "headline": "Olympic committee announces new host city",
+    "body": "Olympic committee announces new host city. The winner credited months of altitude training for the result. Organisers expect record ticket sales for the event. The coach praised the player's pace and finishing ability. Contact: press@example.com, published 2026-11-19."
+  }
+]

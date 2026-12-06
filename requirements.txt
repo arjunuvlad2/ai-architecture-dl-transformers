@@ -1,0 +1,22 @@
+# AI Architecture: Deep Learning & Transformers - lab requirements
+# Python 3.10 - 3.12 recommended
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow>=2.16
+keras-tuner
+torch
+torch_geometric
+transformers>=4.41
+datasets
+sentence-transformers
+accelerate
+peft
+faiss-cpu
+gensim>=4.3.3
+nltk
+networkx
+psutil
+ipykernel
+ipywidgets

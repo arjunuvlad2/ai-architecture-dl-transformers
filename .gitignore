@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+# files created while running the labs
+kt_runs/
+distilbert-sst2/
+my-distilbert-sentiment/
+day3/data_pyg/
+data/pima-indians-diabetes.csv
