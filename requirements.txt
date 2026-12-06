@@ -6,6 +6,7 @@ matplotlib
 scikit-learn
 tensorflow>=2.16
 keras-tuner
+tensorboard
 torch
 torch_geometric
 transformers>=4.41

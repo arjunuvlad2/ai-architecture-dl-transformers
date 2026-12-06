@@ -43,7 +43,10 @@ cd ai-architecture-dl-transformers
 
 No git? On the GitHub page, click **Code ▸ Download ZIP** and unzip it.
 
-### 2. Create a Python environment (one time, ~5 minutes)
+### 2. Create a Python environment (one time, ~5–10 minutes)
+
+> **Before you start:** use **Python 3.10, 3.11 or 3.12** (tested on 3.11) and keep **at least 8 GB of free disk**.
+> The environment takes about **3 GB** and the models and datasets it downloads take about **2.3 GB**, about **5.3 GB** in total.
 
 **Windows (PowerShell)**
 ```powershell
@@ -70,7 +73,7 @@ pip install -r requirements.txt
 2. Install the extensions **Python** and **Jupyter** (Microsoft) if VS Code asks.
 3. Open `setup/00_environment_check.ipynb`.
 4. Top-right: **Select Kernel ▸ Python Environments ▸ `.venv`** (or the VM's Python).
-5. Click **Run All**. Every line should show ✅. It also pre-downloads all models (~2.5 GB, one time).
+5. Click **Run All**. Every line should show ✅. It also pre-downloads all models and datasets (~2.3 GB, one time, ~5–8 minutes).
 
 ### 4. Run a lab
 
@@ -85,18 +88,21 @@ jupyter notebook
 
 ---
 
-## ⏱ Run times (laptop CPU, after the setup notebook has downloaded everything)
+## ⏱ Run times (measured on a laptop CPU after the setup notebook has downloaded everything; older Windows laptops can take 1.5–2× longer)
 
 | Notebook | Approx. time |
 |---|---|
-| S01, S02, S04, S05, S06 | < 2 min each |
-| S03 (optimiser comparison + tuner) | ~3 min |
-| S07 (IMDB, `QUICK = True`) | ~4–6 min · set `QUICK = False` for full data (~12 min) |
+| S01, S02, S04 | ~1–2 min each |
+| S05 (20 Newsgroups + sentiment) | ~2 min |
+| S06 (Word2Vec, GloVe, sentence embeddings, FAISS) | ~3 min |
+| S03 (optimiser comparison + Keras Tuner) | ~6 min |
+| S07 (IMDB, `QUICK = True`) | ~7–8 min · set `QUICK = False` for full data (~20 min) |
 | S08 (two seq2seq models) | ~4 min |
-| S09 (7 Hugging Face models) | ~2 min |
-| S10 (DistilBERT fine-tune) | ~4–6 min |
-| S11 (CNN + transfer + GAN) | ~6 min |
-| S12 (GNNs) | ~1 min |
+| S09 (8 Hugging Face models) | ~7 min |
+| S10 (DistilBERT fine-tune + RAG) | ~2 min on a Mac (Apple GPU) · ~6–8 min on a CPU-only laptop |
+| S11 (CNN + transfer + GAN) | ~5 min |
+| S12 (GNNs) | ~3–4 min |
+| S13–14 capstone (any track) | ~1–3 min |
 
 ---
 
@@ -109,6 +115,7 @@ jupyter notebook
 | `nltk` LookupError | Re-run the first code cell, which downloads the NLTK resources |
 | Hugging Face download is slow or blocked | Run `setup/00_environment_check.ipynb` once on a good connection; models are then cached |
 | `FileNotFoundError: data/...` | Open the **repository folder** in VS Code (not a single file), so the notebook can find `data/` |
+| Kernel dies at a FAISS cell (macOS) | The notebooks already set `KMP_DUPLICATE_LIB_OK` and one FAISS thread. If you wrote your own cell, run `faiss.omp_set_num_threads(1)` after `import faiss` |
 | Out of memory | Close other notebooks (**Restart** their kernels), and keep `QUICK = True` in S07 |
 
 ---
